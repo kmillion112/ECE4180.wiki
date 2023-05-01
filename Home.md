@@ -1,8 +1,7 @@
 # Integrated Weather System on Mbed
 ### by Corey Braun, Keegan Million, and Rhea Prem
 
-Weather beacon that uses a variety of external sensors to measure outside variables like humidity,
-temperature, altitude, particle count, and system positioning (accelerometer). Our system will then be able to show GUIs of our variables through a uLCD board and be able to connect to phones via Bluetooth to send data and receive commands. Will also include an error check system for correct orientation of system and external speaker that can notify user of weather and errors.
+Weather beacon that uses a variety of external sensors to measure outside variables like humidity, temperature, altitude, particle count, and system positioning (accelerometer). Our system shows GUIs of these outputted variables on an uLCD board. It also connects to your phone via Bluetooth to send live data and receive commands. Will also include an error check system for correct orientation of system.
 
 Sensors that we are using include...
 1. uLCD-144-G2 128 by 128 Smart Color LCD with uSD card for images
@@ -48,7 +47,12 @@ Follow this wiring for the LSM9DS1 IMU,
 
 Follow this wiring for the Sparkfun Humidity and Temperature Breakout,
 
+<img width="184" alt="Screen Shot 2023-05-01 at 11 44 24 AM" src="https://user-images.githubusercontent.com/80563917/235480829-30b0f52b-55f2-4ba1-bea7-8156698026f4.png">
+
+
 Follow this wiring for the Pressure Sensor Breakout,
+
+<img width="226" alt="Screen Shot 2023-05-01 at 11 44 31 AM" src="https://user-images.githubusercontent.com/80563917/235480843-18b839ee-8900-4570-a492-0411c51df5d8.png">
 
 
 You can also use this picture from our actual set up as reference.
