@@ -3,6 +3,10 @@
 
 Weather beacon that uses a variety of external sensors to measure outside variables like humidity, temperature, altitude, particle count, and system positioning (accelerometer). Our system shows GUIs of these outputted variables on an uLCD board. It also connects to your phone via Bluetooth to send live data and receive commands. Will also include an error check system for correct orientation of system.
 
+
+***
+## Component List
+
 Sensors that we are using include...
 1. uLCD-144-G2 128 by 128 Smart Color LCD with uSD card for images
 
@@ -276,3 +280,7 @@ We are also using the LCD screen to show different weather graphics. This code c
 
 
 A combined version of all these aspects is in the code section of the repo.
+
+***
+## Video
+Here is a video demoing the entire system at work.
