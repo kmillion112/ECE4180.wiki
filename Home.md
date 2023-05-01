@@ -71,7 +71,7 @@ You can also use these pictures from our actual set up as reference.
 ## Code
 Here is a breakdown of some components of the code. 
 
-For basic printing of sensor data, you can follow this example...
+For basic printing of all sensor data to the terminal, you can follow this example...
 
 ```
 #include "MPL3115A2/MPL3115A2.h"
@@ -150,9 +150,9 @@ int main()
         sample_ktemp = temphumid.sample_ktemp();
         sample_humid = temphumid.sample_humid();
 
-        alt = mpl.getAltitude() ;
-        bar = mpl.getPressure() ;
-        temp = mpl.getTemperature() ;
+        alt = mpl.getAltitude();
+        bar = mpl.getPressure();
+        temp = mpl.getTemperature();
 
         lightLevel = lightSensor;
 
@@ -210,14 +210,14 @@ int main()
                 if (blue.getc()==char(~('!' + 'B' + bnum + bhit))) { //checksum OK?
                     myled = bnum - '0'; //current button number will appear on LEDs
                     switch (bnum) {
-                        case '1': //number button 1 for temp
+                        case '1': //number button 1
                             if (bhit=='1') {
                                 //add hit code here
                             } else {
                                 //add release code here
                             }
                             break;
-                        case '2': //number button 2 other sensors...
+                        case '2': //number button 2
                             if (bhit=='1') {
                                 //add hit code here
                             } else {
@@ -238,7 +238,7 @@ int main()
                                 //add release code here
                             }
                             break;
-                        case '5': //button 5 up arrow, date increment
+                        case '5': //button 5 up arrow
                             if (bhit=='1') {
                                 //add hit code here
                             } else {
@@ -252,7 +252,7 @@ int main()
                                 //add release code here
                             }
                             break;
-                        case '7': //button 7 left arrow new lcd screen
+                        case '7': //button 7 left arrow
                             if (bhit=='1') {
                                 //add hit code here
 
@@ -260,7 +260,7 @@ int main()
                                 //add release code here
                             }
                             break;
-                        case '8': //button 8 right arrow, new lcd screen
+                        case '8': //button 8 right arrow
                             if (bhit=='1') {
                                 //add hit code here
 
