@@ -55,9 +55,12 @@ Follow this wiring for the Pressure Sensor Breakout,
 <img width="226" alt="Screen Shot 2023-05-01 at 11 44 31 AM" src="https://user-images.githubusercontent.com/80563917/235480843-18b839ee-8900-4570-a492-0411c51df5d8.png">
 
 
-You can also use this picture from our actual set up as reference.
+You can also use these pictures from our actual set up as reference.
 
 <img width="456" alt="Screen Shot 2023-04-30 at 10 47 20 PM" src="https://user-images.githubusercontent.com/80563917/235394513-41222606-2820-4bd5-b735-88f11f869045.png">
+
+
+![IMG_7959](https://user-images.githubusercontent.com/80563917/235481953-76247be1-78b9-4a7a-935d-7334f546640d.jpg)
 
 
 ***
