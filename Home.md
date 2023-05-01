@@ -61,4 +61,3 @@ You can also use this picture from our actual set up as reference.
 Here is a breakdown of some components of the code. 
 For basic printing of sensor data, you can follow this example...
 
-
