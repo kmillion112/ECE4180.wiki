@@ -61,3 +61,15 @@ You can also use this picture from our actual set up as reference.
 Here is a breakdown of some components of the code. 
 For basic printing of sensor data, you can follow this example...
 
+```
+#include "MPL3115A2/MPL3115A2.h"
+
+#include "mbed.h"
+
+#include "HTU21D.h"
+
+#include "MPL3115A2.h"
+
+#include "LSM9DS1.h"
+```
+
