@@ -7,8 +7,7 @@ temperature, altitude, particle count, and system positioning (accelerometer). O
 Sensors that we are using include...
 1. uLCD-144-G2 128 by 128 Smart Color LCD with uSD card for images
 2. Adafruit Bluefruit LE UART Friend - Bluetooth Low Energy (BLE)
-3. Humidity
-4. Temperature
+3. Sparkfun Humidity and Temperature Sensor — HTU21D
 5. Particle Count
 6. LSM9DS1 IMU
 
@@ -29,5 +28,12 @@ Follow this wiring for the LSM9DS1 IMU,
 
 <img width="159" alt="Screen Shot 2023-04-30 at 10 40 44 PM" src="https://user-images.githubusercontent.com/80563917/235394034-e4f27460-c59a-4e1d-bedc-d24369f39a7b.png">
 
+Follow this wiring for the Sparkfun Humidity and Temperature Breakout,
+
+Follow this wiring for the Particle Count Breakout,
+
 
 You can also use this picture from our actual set up as reference.
+
+<img width="456" alt="Screen Shot 2023-04-30 at 10 47 20 PM" src="https://user-images.githubusercontent.com/80563917/235394513-41222606-2820-4bd5-b735-88f11f869045.png">
+
