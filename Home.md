@@ -6,10 +6,28 @@ temperature, altitude, particle count, and system positioning (accelerometer). O
 
 Sensors that we are using include...
 1. uLCD-144-G2 128 by 128 Smart Color LCD with uSD card for images
+
+<img width="484" alt="Screen Shot 2023-04-30 at 10 57 51 PM" src="https://user-images.githubusercontent.com/80563917/235395472-2fea0b9d-2bb6-4229-912e-86967edfdb2d.png">
+
 2. Adafruit Bluefruit LE UART Friend - Bluetooth Low Energy (BLE)
+
+<img width="470" alt="Screen Shot 2023-04-30 at 10 58 34 PM" src="https://user-images.githubusercontent.com/80563917/235395495-096056cf-08ce-425e-b633-802b8fb4e366.png">
+
+
 3. Sparkfun Humidity and Temperature Sensor — HTU21D
+
+<img width="630" alt="Screen Shot 2023-04-30 at 10 58 42 PM" src="https://user-images.githubusercontent.com/80563917/235395505-e03aef2d-195e-42b5-b00b-30b403e492fc.png">
+
+
 5. MPL3115A2 Pressure Sensor
+
+<img width="571" alt="Screen Shot 2023-04-30 at 10 58 50 PM" src="https://user-images.githubusercontent.com/80563917/235395516-b1558546-1c74-4fd1-9f5c-52c072e5cc2e.png">
+
+
 6. LSM9DS1 IMU
+
+<img width="165" alt="Screen Shot 2023-04-30 at 10 59 10 PM" src="https://user-images.githubusercontent.com/80563917/235395526-e6edbf9a-3655-4875-8887-efc40657d74f.png">
+
 
 ***
 ## Wiring
@@ -36,4 +54,11 @@ Follow this wiring for the Pressure Sensor Breakout,
 You can also use this picture from our actual set up as reference.
 
 <img width="456" alt="Screen Shot 2023-04-30 at 10 47 20 PM" src="https://user-images.githubusercontent.com/80563917/235394513-41222606-2820-4bd5-b735-88f11f869045.png">
+
+
+***
+## Code
+Here is a breakdown of some components of the code. 
+For basic printing of sensor data, you can follow this example...
+
 
