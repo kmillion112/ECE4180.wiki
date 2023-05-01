@@ -10,19 +10,24 @@ Sensors that we are using include...
 3. Humidity
 4. Temperature
 5. Particle Count
-6. Accelerometer
+6. LSM9DS1 IMU
 
 ***
 ## Wiring
 Follow this wiring for the uLCD,
 
+<img width="295" alt="Screen Shot 2023-04-30 at 10 40 25 PM" src="https://user-images.githubusercontent.com/80563917/235394014-1284a170-ec89-40a5-b815-58f5301cd038.png">
 
-<img width="298" alt="Screen Shot 2023-04-29 at 8 57 34 PM" src="https://user-images.githubusercontent.com/80563917/235330554-b85b2477-4e6c-48b8-9734-10241e7db6c2.png">
 
-You can also use this picture from our actual set up as reference.
 
 Follow this wiring for the BLE UART,
 
-<img width="242" alt="Screen Shot 2023-04-29 at 9 04 02 PM" src="https://user-images.githubusercontent.com/80563917/235330599-fdb18632-84fc-4588-b279-b3ca6ca34fcc.png">
+<img width="246" alt="Screen Shot 2023-04-30 at 10 40 32 PM" src="https://user-images.githubusercontent.com/80563917/235394025-69a4fb0a-aa4f-48e1-a814-88cac51d83c4.png">
 
 
+Follow this wiring for the LSM9DS1 IMU,
+
+<img width="159" alt="Screen Shot 2023-04-30 at 10 40 44 PM" src="https://user-images.githubusercontent.com/80563917/235394034-e4f27460-c59a-4e1d-bedc-d24369f39a7b.png">
+
+
+You can also use this picture from our actual set up as reference.
