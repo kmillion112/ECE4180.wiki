@@ -8,7 +8,7 @@ Sensors that we are using include...
 1. uLCD-144-G2 128 by 128 Smart Color LCD with uSD card for images
 2. Adafruit Bluefruit LE UART Friend - Bluetooth Low Energy (BLE)
 3. Sparkfun Humidity and Temperature Sensor — HTU21D
-5. Particle Count
+5. MPL3115A2 Pressure Sensor
 6. LSM9DS1 IMU
 
 ***
@@ -30,7 +30,7 @@ Follow this wiring for the LSM9DS1 IMU,
 
 Follow this wiring for the Sparkfun Humidity and Temperature Breakout,
 
-Follow this wiring for the Particle Count Breakout,
+Follow this wiring for the Pressure Sensor Breakout,
 
 
 You can also use this picture from our actual set up as reference.
