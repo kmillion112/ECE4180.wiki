@@ -265,3 +265,7 @@ int main()
 }
 
 ```
+We are also using the LCD screen to show different weather graphics. This code can be seen below...
+
+
+A combined version of all these aspects is in the code section of the repo.
