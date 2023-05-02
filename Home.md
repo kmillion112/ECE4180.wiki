@@ -32,6 +32,11 @@ Sensors that we are using include...
 <img width="165" alt="Screen Shot 2023-04-30 at 10 59 10 PM" src="https://user-images.githubusercontent.com/80563917/235395526-e6edbf9a-3655-4875-8887-efc40657d74f.png">
 
 
+7.  Speaker - PCB Mount
+
+<img width="184" alt="Screen Shot 2023-05-02 at 6 32 26 PM" src="https://user-images.githubusercontent.com/80563917/235799900-2bf9786d-caa1-499c-be76-4641572e1525.png">
+
+
 ***
 ## Wiring
 Follow this wiring for the uLCD,
@@ -58,6 +63,9 @@ Follow this wiring for the Pressure Sensor Breakout,
 
 <img width="226" alt="Screen Shot 2023-05-01 at 11 44 31 AM" src="https://user-images.githubusercontent.com/80563917/235480843-18b839ee-8900-4570-a492-0411c51df5d8.png">
 
+Follow. this wiring for the Speaker,
+
+PUT WIRING HERE
 
 You can also use these pictures from our actual set up as reference.
 
