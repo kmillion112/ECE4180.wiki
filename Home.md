@@ -1,7 +1,7 @@
 # Integrated Weather System on Mbed
 ### by Corey Braun, Keegan Million, and Rhea Prem
 
-Weather beacon that uses a variety of external sensors to measure outside variables like humidity, temperature, altitude, particle count, and system positioning (accelerometer). Our system shows GUIs of these outputted variables on an uLCD board. It also connects to your phone via Bluetooth to send live data and receive commands. Will also include an error check system for correct orientation of system.
+Weather beacon that uses a variety of external sensors to measure outside variables like humidity, temperature, altitude, particle count, and system positioning (accelerometer). Our system shows different screens of these outputted variables on an uLCD board. It also connects to your phone via Bluetooth to send live data and receive commands. Will also include an error check system for correct orientation of system.
 
 
 ***
@@ -276,7 +276,37 @@ int main()
 }
 
 ```
-We are also using the LCD screen to show different weather graphics. This code can be seen below...
+We are also using the LCD screen to show different values we are reading. An example code for reading altitude data and printing to the LCD is shown below...
+
+```
+void printAttitude(float ax, float ay, float az, float mx, float my, float mz) {
+    float roll = atan2(ay, az);
+    float pitch = atan2(-ax, sqrt(ay * ay + az * az));
+
+    mx = -mx;
+    float heading;
+
+    if (my == 0.0)
+        heading = (mx < 0.0) ? 180.0 : 0.0;
+    else
+        heading = atan2(mx, my) * 360.0 / (2.0 * PI);
+
+    heading -= DECLINATION;
+
+    if (heading > 180.0)
+        heading = heading - 360.0;
+    else if (heading < -180.0)
+        heading = 360.0 + heading;
+    else if (heading < 0.0)
+        heading = 360.0 + heading;
+
+    pitch *= 180.0 / PI;
+    roll *= 180.0 / PI;
+
+    uLCD.printf("Pitch: %f,    Roll: %f degress\n\r", pitch, roll);
+    uLCD.printf("Magnetic Heading: %f degress\n\r", heading);
+}
+```
 
 
 A combined version of all these aspects is in the code section of the repo.
