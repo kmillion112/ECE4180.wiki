@@ -313,4 +313,6 @@ A combined version of all these aspects is in the code section of the repo.
 
 ***
 ## Video
-Here is a video demoing the entire system at work.
+Hit the link below to see a YouTube video of our system at work!
+
+https://www.youtube.com/shorts/DPtaRCkwAuY
