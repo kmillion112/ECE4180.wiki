@@ -309,7 +309,7 @@ void printAttitude(float ax, float ay, float az, float mx, float my, float mz) {
 ```
 
 
-A combined version of all these aspects is in the code section of the repo under the name FINALSubmit4180.
+A combined version of all these aspects is in the code section of the repo.
 
 ***
 ## Video
